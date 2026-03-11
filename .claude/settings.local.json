@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew:*)",
+      "Bash(tree:*)",
+      "Bash(dir /s /b \"C:\\\\Users\\\\yongwoo\\\\AndroidStudioProjects\\\\SmsToDBApp\\\\app\")",
+      "Bash(where /R \"%LOCALAPPDATA%\\\\Android\\\\Sdk\\\\platform-tools\" adb.exe)",
+      "Bash(where /R \"%USERPROFILE%\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\platform-tools\" adb.exe)",
+      "Bash(\"C:\\\\Users\\\\yongwoo\\\\AppData\\\\Local\\\\Android\\\\Sdk\\\\platform-tools\\\\adb.exe\" devices)",
+      "Bash(rm:*)"
+    ]
+  }
+}
